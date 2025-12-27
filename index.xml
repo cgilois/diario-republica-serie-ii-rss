@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Diário da República – Série II (Portugal)</title>
+    <link>https://diariodarepublica.pt</link>
+    <description>
+      Avis, décisions et actes administratifs – Série II – Diário da República (Portugal).
+      Inclut notamment les avis et procédures liés aux AOP / IGP.
+    </description>
+    <language>pt-PT</language>
+    <generator>GitHub Pages</generator>
+  </channel>
+</rss>
